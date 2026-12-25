@@ -1,0 +1,56 @@
+
+
+body{
+    background: linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url("./default.jpg")
+    center / cover fixed;
+}
+.top {
+    background-color: rgba(85,124,145,0.4);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+.user {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.logo {
+    width: 100px;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+}
+
+.header-button {
+    padding: 10px 20px;
+}
+.text_box_1{
+    background-color: rgba(85,124,145,0.4);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 80px;
+    font-size: 18 px;
+}
+.top_section {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.text_box_2 {
+    background-color: rgba(85,124,145,0.4);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 80px;
+    font-size: 18 px;
+}
+
